@@ -58,6 +58,10 @@ Creates a new API user, or Updates an existing API user.
 ````
 
 ## Error Responses
+**400**
+````
+Bad Data.
+````
 **404**
 ````
 {
