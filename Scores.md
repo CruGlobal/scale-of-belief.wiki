@@ -1,0 +1,63 @@
+# Scores
+
+## GET
+
+### Request
+````
+/scores?uri=http://some.uri.com
+````
+### Response
+````
+[
+  {
+    uri: "http://some.uri.com"
+    score: {
+      unaware: 2,
+      curious: 3,
+      follower: 1,
+      guide: 4,
+      confidence: 35
+    }
+  },
+  {
+    uri: "http://some.uri.com/some/path"
+    score: {
+      unaware: 1,
+      curious: 3,
+      follower: 1,
+      guide: 5,
+      confidence: 50
+    }
+  },
+  {
+    uri: "http://some.uri.com/another/path"
+    score: {
+      unaware: 5,
+      curious: 2,
+      follower: 1,
+      guide: 3,
+      confidence: 95
+    }
+  }
+]
+````
+
+## Error Responses
+**404**
+````
+{
+  message: 'Not Found'
+}
+````
+**401**
+````
+{
+  message: 'Unauthorized'
+}
+````
+**500**
+````
+{
+  message: 'Internal Server Error'
+}
+````
