@@ -68,6 +68,10 @@ X-Api-Key       | `<api-key>`      | Trusted servers
 ````
 
 ## Error Responses
+**400**
+````
+Bad Data.
+````
 **404**
 ````
 {
