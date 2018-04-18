@@ -7,6 +7,14 @@ Retrieves the content scores of all URIs with the given URI as a prefix.
 ````
 /scores?uri=http://some.uri.com
 ````
+
+**Headers**
+
+Name            | Value            | Condition
+--------------- | ---------------- | ----------
+Authorization   | Bearer `<token>` | Admin UI
+X-Api-Key       | `<api-key>`      | Trusted servers
+
 ### Response
 If there are no results, it returns an empty array.
 
