@@ -1,0 +1,88 @@
+# Score
+
+## GET
+
+### Request
+````
+/score?uri=http://some.uri.com
+````
+
+### Response
+
+**200**
+````
+{
+  uri: "http://some.uri.com"
+  score: {
+    unaware: 2,
+    curious: 3,
+    follower: 1,
+    guide: 4,
+    confidence: 35
+  }
+}
+````
+
+
+## POST
+The `POST` request is used for both Create and Update actions. The same input is used for both, and the same responses come back for each.
+### Request
+````
+/score
+````
+**Headers**
+
+Name            | Value            | Condition
+--------------- | ---------------- | ----------
+Content-Type    | application/json | 
+Authorization   | Bearer `<token>` | Admin UI
+X-Api-Key       | `<api-key>`      | Trusted servers
+
+**Request Body**
+````
+{
+  uri: "http://some.uri.com"
+  score: {
+    unaware: 2,
+    curious: 3,
+    follower: 1,
+    guide: 4,
+    confidence: 35
+  }
+}
+````
+### Response
+
+**200**
+````
+{
+  uri: "http://some.uri.com"
+  score: {
+    unaware: 2,
+    curious: 3,
+    follower: 1,
+    guide: 4,
+    confidence: 35
+  }
+}
+````
+
+## Error Responses
+**404**
+````
+{
+  message: 'Not Found'
+}
+````
+**401**
+````
+{
+  message: 'Unauthorized'
+}
+````
+**500**
+````
+{
+  message: 'Internal Server Error'
+}
+````
