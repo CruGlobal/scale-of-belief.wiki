@@ -1,6 +1,7 @@
 # Score
 
 ## GET
+Retrieves the content score of a particular URI.
 
 ### Request
 ````
@@ -25,7 +26,7 @@
 
 
 ## POST
-The `POST` request is used for both Create and Update actions. The same input is used for both, and the same responses come back for each.
+The `POST` request is used for both Creating and Updating scores. The same input is used for both, and the same responses come back for each.
 ### Request
 ````
 /score
