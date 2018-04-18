@@ -7,6 +7,14 @@ The content endpoint is meant to return pages that have not been scored yet, but
 ````
 /content?uri=http://some.uri.com
 ````
+
+**Headers**
+
+Name            | Value            | Condition
+--------------- | ---------------- | ----------
+Authorization   | Bearer `<token>` | Admin UI
+X-Api-Key       | `<api-key>`      | Trusted servers
+
 ### Response
 If there are no results, it returns an empty array.
 
