@@ -8,6 +8,9 @@ Retrieves the content scores of all URIs with the given URI as a prefix.
 /scores?uri=http://some.uri.com
 ````
 ### Response
+If there are no results, it returns an empty array.
+
+**200**
 ````
 [
   {
@@ -44,12 +47,6 @@ Retrieves the content scores of all URIs with the given URI as a prefix.
 ````
 
 ## Error Responses
-**404**
-````
-{
-  message: 'Not Found'
-}
-````
 **401**
 ````
 {
