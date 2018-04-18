@@ -16,12 +16,6 @@ The content endpoint is meant to return pages that have not been scored yet, but
 ````
 
 ## Error Responses
-**404**
-````
-{
-  message: 'Not Found'
-}
-````
 **401**
 ````
 {
