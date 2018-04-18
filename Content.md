@@ -8,6 +8,9 @@ The content endpoint is meant to return pages that have not been scored yet, but
 /content?uri=http://some.uri.com
 ````
 ### Response
+If there are no results, it returns an empty array.
+
+**200**
 ````
 [
   "http://some.uri.com/unscored/1",
