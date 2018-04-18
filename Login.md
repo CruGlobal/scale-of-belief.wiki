@@ -37,3 +37,11 @@ This just calls the `POST` method of the same resource.
   iat: 1522075863
 }
 ````
+
+## Error Responses
+**401**
+````
+{
+  message: 'Unauthorized'
+}
+````
