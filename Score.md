@@ -8,6 +8,13 @@ Retrieves the content score of a particular URI.
 /score?uri=http://some.uri.com
 ````
 
+**Headers**
+
+Name            | Value            | Condition
+--------------- | ---------------- | ----------
+Authorization   | Bearer `<token>` | Admin UI
+X-Api-Key       | `<api-key>`      | Trusted servers
+
 ### Response
 
 **200**
