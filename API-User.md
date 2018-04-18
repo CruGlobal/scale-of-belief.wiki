@@ -6,6 +6,15 @@ Returns a single API user for the given GUID
 ````
 /api-user?guid={some-guid}
 ````
+
+**Headers**
+
+Name            | Value            | Condition
+--------------- | ---------------- | ----------
+Authorization   | Bearer `<token>` | Admin UI
+X-Api-Key       | `<api-key>`      | Trusted servers (this is supported but likely won't be used)
+
+
 ### Response
 **200**
 
@@ -34,6 +43,19 @@ Super user
 ## POST
 Creates a new API user, or Updates an existing API user.
 ### Request
+````
+/api-user
+````
+
+**Headers**
+
+Name            | Value            | Condition
+--------------- | ---------------- | ----------
+Content-Type    | application/json | 
+Authorization   | Bearer `<token>` | Admin UI
+X-Api-Key       | `<api-key>`      | Trusted servers (this is supported but likely won't be used)
+
+**Request Body**
 ````
 {
   guid: "123a4bcd-5678-e901-2fg3-45678h9i0jkl"
