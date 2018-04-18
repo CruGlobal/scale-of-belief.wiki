@@ -5,6 +5,13 @@ Returns all of the API users in the system.
 ````
 /api-users
 ````
+**Headers**
+
+Name            | Value            | Condition
+--------------- | ---------------- | ----------
+Authorization   | Bearer `<token>` | Admin UI
+X-Api-Key       | `<api-key>`      | Trusted servers (this is supported, but likely won't be used)
+
 ### Response
 **200**
 ````
