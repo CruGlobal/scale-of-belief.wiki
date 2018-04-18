@@ -1,6 +1,7 @@
 # Scores
 
 ## GET
+Retrieves the content scores of all URIs with the given URI as a prefix.
 
 ### Request
 ````
